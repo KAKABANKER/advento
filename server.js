@@ -11,7 +11,7 @@ const PORT = process.env.PORT || 3000;
 
 const PLUMIFY_PRODUCT_HASH = 'huk4la8duy';
 const PLUMIFY_API_TOKEN = '0RRWtMOuHsAQlR7S0zEnlGBnLEnr8DgoDJS3GTecxH7nZr2X01kHo6rxrOGa';
-const BASE_URL = 'https://advento.onrender.com';
+const BASE_URL = 'https://advento-dwi4.onrender.com';
 
 app.use(cors({ origin: '*', credentials: true }));
 app.use(bodyParser.json({ limit: '10mb' }));
