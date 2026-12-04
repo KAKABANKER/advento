@@ -16,7 +16,9 @@ const BASE_URL = 'https://amosshoup.shop';
 app.use(cors({ origin: '*', credentials: true }));
 app.use(bodyParser.json({ limit: '10mb' }));
 app.use(bodyParser.urlencoded({ extended: true, limit: '10mb' }));
-app.use(express.static(path.join(__dirname, 'public')));
+
+// Serve os arquivos estáticos da RAIZ (index.html, checkout.html, etc.)
+app.use(express.static(__dirname));
 
 initDatabase();
 
