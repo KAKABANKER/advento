@@ -11,13 +11,13 @@ const PORT = process.env.PORT || 3000;
 
 const PLUMIFY_PRODUCT_HASH = 'huk4la8duy';
 const PLUMIFY_API_TOKEN = '0RRWtMOuHsAQlR7S0zEnlGBnLEnr8DgoDJS3GTecxH7nZr2X01kHo6rxrOGa';
-const BASE_URL = 'https://amosshoup.shop';
+const BASE_URL = 'https://advento.onrender.com';
 
 app.use(cors({ origin: '*', credentials: true }));
 app.use(bodyParser.json({ limit: '10mb' }));
 app.use(bodyParser.urlencoded({ extended: true, limit: '10mb' }));
 
-// Serve os arquivos estáticos da RAIZ (index.html, checkout.html, etc.)
+// Serve os arquivos estáticos da raiz (index.html, checkout.html, etc.)
 app.use(express.static(__dirname));
 
 initDatabase();
